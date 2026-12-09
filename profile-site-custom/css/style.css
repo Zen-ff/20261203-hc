@@ -1,0 +1,205 @@
+@charset 'utf 8';
+
+@media screen and (max-width:767px) {
+#profile .detail-mb{
+    display: block;
+}
+#profile .detail{
+    display: none;
+}
+#profile{
+    flex-direction: column;
+    margin-bottom: 40px !important;
+}
+#profile .img{
+    align-items: center;
+    margin:20px 0 0 0;
+}
+body{
+    padding: 0 50px;
+}
+.works-list{
+    margin-top: 30px;
+    flex-direction: column;
+    width: 100%;
+    gap: 30px;
+}
+header .navi li:first-child{
+    margin-left: 70px !important;
+}
+header .navi li{
+    margin-left: 20px !important;
+}
+.main-visual{
+    margin-bottom: 40px !important;
+}
+.introduction{
+    margin-bottom: 40px !important;
+}
+}
+@media screen and (min-width:768px) {
+#profile .detail-mb{
+    display: none;
+}
+#profile .detail{
+    display: block;
+}
+#profile .img{
+    padding: 60px;
+}
+body{
+    padding: 0 160px;
+}
+.works-list li{
+    width: 32% !important;
+}
+}
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(180deg, #eeeeee 0%, #eaeaea 8.3%, #e7e7e7 16.7%, #e3e3e3 25%, #e0e0e0 33.3%, #dcdcdc 41.7%, #d9d9d9 50%, #d5d5d5 58.3%, #d2d2d2 66.7%, #cecece 75%, #cbcbcb 83.3%, #c7c7c7 91.7%, #c4c4c4 100%);
+background: linear-gradient(in oklch 180deg, #eeeeee 0%, #c4c4c4 100%);
+  
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+
+/*----------------------------------------
+Header
+----------------------------------------*/
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 20px;
+}
+header .logo {
+  max-width: 190px;
+  line-height: 0;
+}
+header .logo a {
+  display: block;
+}
+
+header .navi {
+  display: flex;
+  align-items: center;
+  
+}
+header .navi li {
+  font-size: 18px;
+  margin-left: 40px;
+  
+}
+.navi li a{
+    color: #707070;
+}
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.7;
+  color: goldenrod !important;
+}
+/*----------------------
+Main-visual
+----------------------*/
+.main-visual {
+  margin-bottom: 80px;
+}
+/*----------------------
+Introduction
+----------------------*/
+.introduction {
+  margin-bottom: 80px;
+  text-align: center;
+}
+.introduction .catchphrase {
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.introduction .catchphrase:hover{
+  color: goldenrod;
+  opacity: .7;
+}
+.introduction .text {
+  font-size: 17px;
+  line-height: 2em;
+  letter-spacing: 1px;
+}
+/*----------------------
+Profile
+----------------------*/
+#profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 120px;
+}
+#profile .img {
+  width: 50%;
+  /* margin-left: 80px; */
+}
+#profile .detail {
+  width: 50%;
+  padding-left: 80px;
+}
+#profile .detail p {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing:2.5px;
+}
+#profile .detail h2 {
+  font-size: 24px;
+  cursor: pointer;
+  text-shadow:3px 3px 6px black ;
+}
+
+#profile .detail-mb p {
+  font-size: 14px;
+  line-height: 2;
+}
+/*** Flexbox配置 ***/
+.works-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+/*** 横幅と余白 ***/
+.works-list li {
+  width: 100%;
+  margin-right: 2%;
+  margin-bottom: 15px;
+  border: 1px double goldenrod;
+}
+
+
+.works-list li:nth-child(3n) {
+  margin-right: 0;
+}
+/*----------------------------------------
+Footer
+----------------------------------------*/
+footer {
+  font-size: 12px;
+  padding-bottom: 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+footer .copyright {
+  font-size: 1em;
+}
